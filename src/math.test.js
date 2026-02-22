@@ -1,0 +1,1 @@
+const { sum, subtract, multiply, divide } = require(`./math`);
